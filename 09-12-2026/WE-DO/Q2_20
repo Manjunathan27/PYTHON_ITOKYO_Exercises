@@ -1,0 +1,19 @@
+turnvalue=0
+player1Position=0
+gamewon=0
+
+dievalue= input("Enter a die value")
+while(gamewon==0):
+    if turnvalue%2==0:
+        print("Player 1 turn")
+        if(player1Position==0):
+            if(dievalue==1):
+                player1Position=1
+        if(player1Position==100):
+            gamewon=1
+
+
+        turnvalue=turnvalue+1
+    else:
+        print("Player 2 turn")
+        turnvalue=turnvalue+1

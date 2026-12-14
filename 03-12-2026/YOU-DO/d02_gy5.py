@@ -1,0 +1,47 @@
+print("Snakes and Ladders")
+print("Two players race to square 100")
+first_player_name=input("Enter the First Player: ")
+second_player_name=input("Enter the Second Player: ")
+print("First Player: ",first_player_name)
+print("Second Player: ",second_player_name)
+player_position=0
+player_die_value=int(input("Enter player die [1-6]: "))
+print("Player roll: ",player_die_value)
+computer_die_value=int(input("Enter computer die [1-6]: "))
+print("Computer roll: ",computer_die_value)
+
+print("\n")
+print("Setup and rolls")
+print("First Player: ",first_player_name)
+print("Second Player: ",second_player_name)
+print("Player roll: ",player_die_value)
+print("Computer roll: ",computer_die_value)
+
+
+#Displaying the Matchup between two players (You_do_Day2_1)
+
+matchup_line=first_player_name+ " vs "+second_player_name
+print("\n")
+print("Matchup: ",matchup_line) 
+
+#Displaying the positions of both the players (You_do_Day2_2)
+print("\n")
+print("Starting positions")
+player_position=0
+computer_position=0
+print(first_player_name+": ",player_position)
+print(second_player_name+": ",computer_position)
+
+#Displaying the goal square to the players (You_do_Day2_3)
+
+GOAL_SQUARE = 100
+print("Goal square: ",GOAL_SQUARE)
+
+#Identify the player who is going to play first (You_do_Day2_4)
+
+active_side = first_player_name
+
+#Displaying the preview following with the turn 
+
+print("Next turn: "+ active_side+ " (die ",player_die_value,")")
+print("Following turn: "+second_player_name+"(die ",computer_die_value,")")

@@ -1,0 +1,8 @@
+firstStudentName=input()
+firstStudentMark=float(input())
+secondStudentName=input()
+secondStudentMark=float(input())
+print(f"{"Name":<16}",f"{"Mark":>16}")
+print("--------------------")
+print(f"{firstStudentName:<16}",f"{firstStudentMark:>16.2f}")
+print(f"{secondStudentName:<16}",f"{secondStudentMark:>16.2f}")
