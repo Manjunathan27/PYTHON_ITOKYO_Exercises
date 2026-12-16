@@ -1,0 +1,1 @@
+centre={name:Techhub,city:coimbatore,batches:{PY01:{Meena:24},PY02;{Arul:18}}}
